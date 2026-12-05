@@ -1,4 +1,9 @@
-<h1 align="center">Agentic-imodels</h1>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo_dark.svg">
+  <img src="docs/logo.svg" width="350" alt="agentic-imodels">
+</picture>
+</p>
 <p align="center">Evolving agentic interpretability tools via autoresearch</p>
 
 <p align="center">
